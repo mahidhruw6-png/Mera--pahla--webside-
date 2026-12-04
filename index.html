@@ -1,11 +1,22 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Meri Pehli Website</title>
+<title>Mahi ki Website</title>
 </head>
-<body>
+<body style="text-align:center; font-family: sans-serif; background-color: #fff0f5;">
+
 <h1>Namaste! Main Mahi hoon</h1>
 <p>Yeh meri pehli website hai. Maine khud banayi hai!</p>
-<button>Mujhe Dabao</button>
+
+<button onclick="dabao()" style="padding:15px; font-size:20px; background-color: purple; color: white; border-radius: 10px;">Mujhe Dabao</button>
+
+<p id="jadu" style="font-size:25px; color: red; font-weight: bold;"></p>
+
+<script>
+function dabao() {
+  document.getElementById("jadu").innerText = "Mahi, tum best ho! ❤️";
+}
+</script>
+
 </body>
 </html>
